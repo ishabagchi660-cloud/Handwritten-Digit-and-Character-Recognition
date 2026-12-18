@@ -1,46 +1,72 @@
 # Handwritten Digit and Character Recognition System
 
 ## Project Overview
-This project is a Handwritten Digit and Character Recognition System developed using Python, OpenCV, TensorFlow, and Keras.
 
-It detects and recognizes handwritten digits and characters from images using image processing and deep learning techniques.
+The Handwritten Digit and Character Recognition System is a deep learning-based project that recognizes handwritten digits and alphabetic characters from images using a Convolutional Neural Network (CNN).
+
+The project uses the EMNIST ByClass dataset, which contains 62 classes of handwritten characters, including digits, uppercase letters, and lowercase letters.
+
+## Objectives
+
+- Recognize handwritten digits and characters.
+- Preprocess input images for better recognition.
+- Train a CNN model for character classification.
+- Evaluate model performance using accuracy, loss, and confusion matrices.
 
 ## Technologies Used
+
 - Python
-- Google Colab
+- TensorFlow and Keras
 - OpenCV
 - NumPy
 - Matplotlib
-- TensorFlow
-- Keras
-- EMNIST ByClass Dataset
-
-## Main Features
-- Image loading and preprocessing
-- Grayscale conversion
-- Noise reduction using Gaussian Blur
-- Image thresholding
-- Character segmentation
-- 28 × 28 pixel image conversion
-- Handwritten character recognition
-- Model evaluation
-- Confusion matrix visualization
+- Google Colab
 
 ## Dataset
-The project uses the EMNIST ByClass dataset, containing 62 classes of handwritten digits and letters.
+
+**EMNIST ByClass Dataset**
+
+- 62 character classes
+- Image dimensions: 28 × 28 pixels
+- Grayscale images
+
+## Methodology
+
+1. Dataset collection
+2. Image preprocessing
+3. Image resizing and normalization
+4. CNN model development
+5. Model training and validation
+6. Performance evaluation
+7. Character prediction
+
+## Model Performance
+
+| Evaluation Metric | Result |
+|---|---:|
+| Training Accuracy | 77.25% |
+| Validation Accuracy | 81.67% |
+| Test Accuracy | 81.42% |
+| Test Loss | 0.5558 |
 
 ## Project Files
-- `Handwritten_Digit_Character_Recognition.ipynb` – Project source code and implementation.
-- `handwritten_character_model.keras` – Trained recognition model.
-- `Confusion_Matrix.png` – Model evaluation visualization.
 
-## How to Run
-1. Open Google Colab.
-2. Upload the Jupyter Notebook.
-3. Upload the trained model and required sample images.
-4. Run the notebook cells in sequence.
+- `01_Notebook` – Project implementation notebook
+- `02_Model` – Trained CNN model
+- `03_Results` – Accuracy graph, loss graph, and confusion matrices
+- `04_Report` – Final project report
+- `README.md` – Project documentation
+
+## Results
+
+The trained CNN model achieved 81.42% test accuracy on the EMNIST ByClass dataset. Accuracy graphs, loss graphs, and confusion matrices are included in the repository to demonstrate the model's performance.
 
 ## Conclusion
-This project demonstrates how image processing and deep learning can be combined to recognize handwritten digits and characters.
 
-**Developed as a BCA academic project.**
+This project demonstrates the application of Convolutional Neural Networks in handwritten digit and character recognition. The model successfully learns handwritten character patterns and classifies them into 62 different classes.
+
+## Author
+
+**BCA Project**
+
+Handwritten Digit and Character Recognition System
